@@ -1,0 +1,152 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
+.container {
+  max-width: 900px;
+  margin: auto;
+  padding: 40px;
+  font-family: Arial;
+}
+
+.title {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.upload-section {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+textarea {
+  height: 120px;
+  padding: 10px;
+}
+
+button {
+  padding: 10px;
+  background: #4f46e5;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.results {
+  margin-top: 40px;
+}
+
+.score-card {
+  background: #f4f4f4;
+  padding: 20px;
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.score {
+  font-size: 40px;
+  font-weight: bold;
+}
+
+.skills-section {
+  display: flex;
+  gap: 30px;
+  margin-top: 30px;
+}
+
+.skills-card {
+  flex: 1;
+  background: #f3f3f3;
+  padding: 25px;
+  border-radius: 10px;
+}
+
+.skills-card {
+  flex: 1;
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0px 5px 12px rgba(0,0,0,0.08);
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+li {
+  padding: 4px 0;
+}
+
+.score-bar {
+  width: 100%;
+  height: 20px;
+  background: #ddd;
+  border-radius: 10px;
+  overflow: hidden;
+  margin-top: 15px;
+}
+
+.score-fill {
+  height: 100%;
+  background: linear-gradient(90deg,#6366f1,#4f46e5);
+  transition: width 0.4s ease;
+}
+
+.skills-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  justify-content: center;
+}
+
+.skill-tag {
+  background: #e0e7ff;
+  padding: 6px 10px;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.skill-tag.missing {
+  background: #fee2e2;
+}

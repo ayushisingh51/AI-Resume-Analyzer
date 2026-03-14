@@ -1,0 +1,63 @@
+.dashboard-container {
+  width: 100%;
+  min-height: 100vh;
+  padding: 40px;
+  background: linear-gradient(135deg,#f3f4ff,#dfe3ff);
+}
+.dashboard{
+background: linear-gradient(135deg,#eef2ff,#e0e7ff);
+min-height:100vh;
+padding:30px;
+}
+
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:white;
+padding:15px 30px;
+border-radius:12px;
+box-shadow:0 5px 20px rgba(0,0,0,0.05);
+}
+
+.upload-btn{
+background:#6366f1;
+color:white;
+border:none;
+padding:10px 20px;
+border-radius:8px;
+cursor:pointer;
+}
+
+.hero{
+text-align:center;
+margin-top:40px;
+}
+
+.hero h1{
+font-size:40px;
+}
+
+.cards{
+display:flex;
+gap:20px;
+margin-top:40px;
+}
+
+.card{
+background:white;
+padding:20px;
+border-radius:15px;
+flex:1;
+box-shadow:0 10px 25px rgba(0,0,0,0.08);
+position:relative;
+}
+
+.score{
+position:absolute;
+top:15px;
+right:15px;
+background:#f3f4f6;
+padding:6px 10px;
+border-radius:20px;
+}
