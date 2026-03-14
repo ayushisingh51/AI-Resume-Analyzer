@@ -1,16 +1,51 @@
-# React + Vite
+# AI Resume Analyzer
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+AI Resume Analyzer is a full-stack web application that evaluates resumes against job descriptions and calculates an ATS (Applicant Tracking System) compatibility score.
 
-Currently, two official plugins are available:
+The system parses uploaded PDF resumes, extracts technical skills, compares them with job requirements, and highlights missing keywords to help users optimize their resumes.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Features
 
-## React Compiler
+- Resume upload and PDF parsing
+- ATS score calculation
+- Skill detection from resume
+- Missing skill identification
+- Resume improvement suggestions
+- Resume section detection (Education, Projects, Experience, Skills)
+- Keyword strength visualization
+- Interactive React dashboard
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Tech Stack
 
-## Expanding the ESLint configuration
+Frontend  
+React.js, CSS, Vite
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Backend  
+Node.js, Express.js
+
+Processing  
+PDF-Parse, JavaScript keyword analysis
+
+## Installation
+
+Clone the repository
+
+git clone https://github.com/ayushisingh51/AI-Resume-Analyzer.git
+
+Install backend dependencies
+
+cd backend  
+npm install
+
+Install frontend dependencies
+
+cd ../frontend  
+npm install
+
+Run backend
+
+node index.js
+
+Run frontend
+
+npm run dev
